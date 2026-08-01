@@ -1,6 +1,6 @@
 # Hi, I'm Vitalii
 
-Junior Automation / Integration Specialist focused on practical business workflows.
+Automation / Integration Specialist focused on practical business workflows.
 
 I build automations with **n8n**, APIs, webhooks, Postgres, Google Sheets, Telegram, and AI-assisted workflow logic.  
 My focus is on lead intake, email and notification flows, data validation, routing, logging, and reliable process automation for small businesses.
